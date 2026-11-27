@@ -1,0 +1,98 @@
+.black {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    transition: .2s linear;
+}
+
+.black:hover, .black:focus {
+    background: rgba(0, 0, 0, .5);
+}
+
+.description {
+    height: 470px;
+    display: block;
+    text-decoration: none;
+}
+
+.black .description h1, .black .description p {
+    position: relative;
+    top: 200px;
+    color: rgba(255, 255, 255, 0);
+    transition: .2s linear; 
+}
+
+.black .description h1 {
+    -webkit-transform: translateY(50px);
+    -moz-transform: translateY(50px);
+    -ms-transform: translateY(50px);
+    -o-transform: translateY(50px);
+    transform: translateY(50px);
+    -webkit-transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    -moz-transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    -o-transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+.black .description p {
+    -webkit-transform: translateY(50px);
+    -moz-transform: translateY(50px);
+    -ms-transform: translateY(50px);
+    -o-transform: translateY(50px);
+    transform: translateY(50px);
+    -webkit-transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    -moz-transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    -o-transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    transition: all 1s cubic-bezier(0.19,1,0.22,1);
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+.black:hover .description h1, .black:focus .description h1{
+    -webkit-transform: translateY(0%);
+    -moz-transform: translateY(0%);
+    -ms-transform: translateY(0%);
+    -o-transform: translateY(0%);
+    transform: translateY(0%);
+    -webkit-transition-delay: 0.15s;
+    -moz-transition-delay: 0.15s;
+    -o-transition-delay: 0.15s;
+    transition-delay: 0.15s;
+}
+
+.black:hover .description p, .black:focus .description p {
+    -webkit-transform: translateY(0%);
+    -moz-transform: translateY(0%);
+    -ms-transform: translateY(0%);
+    -o-transform: translateY(0%);
+    transform: translateY(0%);
+    -webkit-transition-delay: 0.275s;
+    -moz-transition-delay: 0.275s;
+    -o-transition-delay: 0.275s;
+    transition-delay: 0.275s;
+}
+
+.black:hover .description h1, .black:hover .description p, .black:focus .description h1, .black:focus .description p {
+    color: rgba(255, 255, 255, 1);
+}
+
+
+
+/* // RESPONSIVE CSS //*/
+
+@media (max-width: 600px) {    
+    .description {
+    height: 300px;
+    }
+    
+    .black .description h1, .black .description p {
+    top: 120px;
+    }
+}
